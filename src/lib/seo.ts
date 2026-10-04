@@ -44,7 +44,8 @@ export function updateSeoMetaData(config: PageSeoConfig, currentLanguage: string
     setMeta('name', 'google-site-verification', GOOGLE_CONFIG.googleSiteVerification);
   }
   setMeta('name', 'viewport', 'width=device-width, initial-scale=1.0, maximum-scale=5.0');
-  setMeta('name', 'theme-color', '#0d9488');
+  setMeta('name', 'theme-color', '#4F46E5');
+  setMeta('name', 'color-scheme', 'only light');
 
   // 3. OpenGraph Tags
   setMeta('property', 'og:title', title);

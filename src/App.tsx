@@ -351,7 +351,7 @@ export default function App() {
   }, [selectedPostSlug]);
 
   return (
-    <div className="min-h-screen bg-[#f8fafc] dark:bg-slate-950 text-slate-900 dark:text-slate-100 flex flex-col font-sans antialiased selection:bg-indigo-500 selection:text-white">
+    <div className="min-h-screen bg-[#f8fafc] text-slate-900 flex flex-col font-sans antialiased selection:bg-indigo-500 selection:text-white">
       {/* Header Navbar */}
       <Navbar
         onNavigateHome={handleNavigateHome}
