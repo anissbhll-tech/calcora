@@ -371,7 +371,7 @@ export default function App() {
       />
 
       {/* Main Content Area */}
-      <main className="flex-1">
+      <main className="flex-1"> <AdcashDisplay zoneId="12419870" />
         {currentView === 'home' && (
           <HomePageView
             calculators={CALCULATORS}
