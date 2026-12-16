@@ -36,7 +36,7 @@ import { SearchModal } from './components/SearchModal';
 import { HistoryFavoritesDrawer } from './components/HistoryFavoritesDrawer';
 import { CookieConsentBanner } from './components/CookieConsentBanner';
 import { BackToTop } from './components/BackToTop';
-
+import { AdcashDisplay } from './components/AdcashDisplay';
 export default function App() {
   const [currentView, setCurrentView] = useState<
     | 'home'
